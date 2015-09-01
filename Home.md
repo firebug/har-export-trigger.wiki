@@ -1,0 +1,1 @@
+Visit [Home Page](http://www.softwareishard.com/blog/har-export-trigger/)
