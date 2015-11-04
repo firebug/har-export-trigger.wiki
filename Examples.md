@@ -34,7 +34,7 @@ File name can use [format string](https://developer.mozilla.org/en-US/docs/Web/J
 ```
 var options = {
   token: "test",
-  fileName: "my test har file %Y, %H:%M:%S"  // Name of the file with format string
+  fileName: "my test har file %Y, %H:%M:%S"  // Name of the file
 };
 
 HAR.triggerExport(options).then(result => {
