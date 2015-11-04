@@ -11,7 +11,7 @@ This script shows how to trigger HAR export and get JSON data back (no local fil
 ```
 var options = {
   token: "test",    // Value of the token in your preferences
-  getData: true,    // True if you want to also get HAR data as a string in the callback
+  getData: true,    // True if you want to get HAR data as a string
 };
 
 HAR.triggerExport(options).then(result => {
