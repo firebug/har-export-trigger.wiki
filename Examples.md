@@ -40,3 +40,14 @@ HAR.triggerExport(options).then(result => {
   // The local file is available now
 });
 ```
+
+### HAR API Ready
+HAR API are injected into a browser tab asynchronously, so when the tab is opened it might take some time to have the API available. But, they are injected just once for the entire life time of the tab, no matter how many times is its content reloaded or navigated to different URL.
+
+In any case, there is an event fired on the content `window` object when the API injection is done.
+
+```
+addEventListener("har-api-ready", event => {
+  console.log("har api ready", event);
+}, false);
+```
