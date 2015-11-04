@@ -7,6 +7,7 @@ All examples bellow assume that the security token in your Firefox profile is se
 
 ### Get HAR Data
 This script shows how to trigger HAR export and get JSON data back (no local file created).
+
 ```
 var options = {
   token: "test",    // Value of the token in your preferences
@@ -50,4 +51,30 @@ In any case, there is an event fired on the content `window` object when the API
 addEventListener("har-api-ready", event => {
   console.log("har api ready", event);
 }, false);
+```
+
+### Page Ready
+_Experimental feature (see also issue [#10](https://github.com/firebug/har-export-trigger/issues/10))_
+
+The extension is also firing new event on the content `window` object that can be used to detect that the page has been fully loaded. This event complements existing `DOMContentLoaded` and `load` events and is fired when the following conditions are true:
+
+* Both `DOMContentLoaded` and `load` events has been fired
+* There is no pending HTTP request
+* No new HTTP request started in given period of time (1500ms by default, see also `devtools.netmonitor.har.pageLoadedTimeout` preference)
+
+The same logic is used for auto-exporting HAR into a file when `devtools.netmonitor.har.enableAutoExportToFile` preference is set to `true`.
+
+Example script:
+
+```
+addEventListener("har-page-ready", event => {
+  var options = {
+    token: "test",
+    getData: true,
+  };
+
+  HAR.triggerExport(options).then(result => {
+    console.log(result.data);
+  });
+}
 ```
