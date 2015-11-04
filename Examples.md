@@ -1,4 +1,9 @@
-Take a look at a few example scripts showing how to trigger HAR export on a page.
+Take a look at the following example scripts showing how to use HAR API.
+
+Do you have an issue with any of the following examples? Please file a [report](https://github.com/firebug/har-export-trigger/issues).
+
+All examples bellow assume that the security token in your Firefox profile is set to `test`. This token needs to be set in `extensions.netmonitor.har.contentAPIToken` preference.
+
 
 ### Get HAR Data
 This script shows how to trigger HAR export and get JSON data back (no local file created).
@@ -11,6 +16,13 @@ var options = {
 HAR.triggerExport(options).then(result => {
   console.log(result.data);
 });
+```
+
+### Clear
+It's possible to clear collected data at any time and export only new HTTP activity.
+
+```
+HAR.clear({token: "test"});
 ```
 
 ### Save To File
@@ -28,10 +40,3 @@ HAR.triggerExport(options).then(result => {
   // The local file is available now
 });
 ```
-
-### Get HAR When Page is Loaded
-It's possible to handle an `har-page-ready` event that is fired when the page is ready (fully loaded). This event complements the existing `DOMContenLoaded` and `onLoad`. It's fired when the following conditions are true.
-
-* 
-
-
