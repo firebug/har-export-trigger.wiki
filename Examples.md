@@ -19,6 +19,21 @@ HAR.triggerExport(options).then(result => {
 });
 ```
 
+### Get HARP Data
+See how to get HARP file back from the collected data.
+
+```
+var options = {
+  token: "test",
+  getData: true,
+  jsonp: true        // Get data as JSONP/HARP
+};
+
+HAR.triggerExport(options).then(result => {
+  console.log(result.data);
+});
+```
+
 ### Clear
 It's possible to clear collected data at any time and export only new HTTP activity.
 
