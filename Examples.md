@@ -53,7 +53,7 @@ var options = {
 };
 
 HAR.triggerExport(options).then(result => {
-  // The local file is available now
+  // The local file is available now, result.data is null since options.getData wasn't set.
 });
 ```
 
