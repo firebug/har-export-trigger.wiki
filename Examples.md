@@ -4,6 +4,7 @@ Do you have an issue with any of the following examples? Please file a [report](
 
 All examples bellow assume that the security token in your Firefox profile is set to `test`. This token needs to be set in `extensions.netmonitor.har.contentAPIToken` preference.
 
+See more [details](http://www.softwareishard.com/blog/har-export-trigger/) about the extension setup.
 
 ### Get HAR Data
 This script shows how to trigger HAR export and get JSON data back (no local file created).
