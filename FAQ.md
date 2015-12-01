@@ -6,7 +6,7 @@ Summary:
 ### HAR is not defined
 Since `HAR` object is exposed into the page content asynchronously it isn't available from the very beginning, so if your script is executed before `HAR` is available you might get `HAR is not defined` error.
 
-_Note that the `HAR` object is exposed to a browser tab just once - after the tab is loaded for the first time. When the tab content (i.e. the web-page) is reloaded or navigated to different location, the `HAR` object stays there all the time._
+_Note that the `HAR` object is exposed to a browser tab just once after the tab is loaded for the first time. When the tab content (i.e. the web-page) is reloaded or navigated to different location, the `HAR` object stays there all the time._
 
 So, there are two solutions for this problem
 
