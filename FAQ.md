@@ -1,4 +1,4 @@
-
+Summary:
 * [HAR is not defined](https://github.com/firebug/har-export-trigger/wiki/FAQ#har-is-not-defined)
 
 ### HAR is not defined
