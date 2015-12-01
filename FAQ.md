@@ -1,4 +1,5 @@
 
+* [HAR is not defined](https://github.com/firebug/har-export-trigger/wiki/FAQ#har-is-not-defined)
 
 ### HAR is not defined
 Since `HAR` object is exposed into the page content asynchronously it isn't available from the very beginning, so if you script is executing before `HAR` is available you might get `HAR is not defined` error.
