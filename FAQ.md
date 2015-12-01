@@ -33,3 +33,5 @@ if (typeof HAR === 'undefined') {
   triggerExport();
 };
 ```
+
+[Similar script](https://github.com/firebug/har-export-trigger/issues/9#issuecomment-160661897) should be used when using Selenium to trigger the export.
