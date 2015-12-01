@@ -8,10 +8,7 @@ Since `HAR` object is exposed into the page content asynchronously it isn't avai
 
 _Note that the `HAR` object is exposed to a browser tab just once after the tab is loaded for the first time. When the tab content (i.e. the web-page) is reloaded or navigated to different location the `HAR` object stays there all the time._
 
-There are two solutions for this problem:
-
-* Make sure the tab is reloaded at least once.
-* Check existence of the `HAR` object before using it. See the script below.
+To solve the error you need to check existence of the `HAR` object before using it. See the script below.
 
 ```
 function triggerExport() {
