@@ -92,5 +92,5 @@ addEventListener("har-page-ready", event => {
   HAR.triggerExport(options).then(result => {
     console.log(result.data);
   });
-}
+});
 ```
